@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "814955859971",
+    "project_id": "notesmaking-flutter",
+    "storage_bucket": "notesmaking-flutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:814955859971:android:0386afa6cf867a5fd57e36",
+        "android_client_info": {
+          "package_name": "com.example.notesapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2cXYjWDykpiEGu_yPy7aRBbsNxGKzXMs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:814955859971:android:6b00057499743498d57e36",
+        "android_client_info": {
+          "package_name": "com.example.notesmakingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2cXYjWDykpiEGu_yPy7aRBbsNxGKzXMs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
